@@ -1,0 +1,7 @@
+{
+  "name": "Consultorio Dental Marcos",
+  "description": "Aplicación moderna de gestión dental para el Consultorio Dental Marcos, con módulos educativos, agenda y gestión de pacientes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
